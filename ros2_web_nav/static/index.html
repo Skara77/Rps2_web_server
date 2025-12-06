@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nav2 Web GUI</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="container">
+    <div id="left">
+      <canvas id="mapCanvas"></canvas>
+      <div id="status"></div>
+    </div>
+    <div id="right">
+      <div class="group">
+        <h3>Tools</h3>
+        <button id="btnNav">2D Nav Goal</button>
+        <button id="btnPose">2D Pose Estimate</button>
+        <button id="btnPan">Pan</button>
+        <button id="btnStop">Stop</button>
+        <button id="btnPause">Pause</button>
+        <button id="btnResume">Devam et</button>
+      </div>
+      <div class="group">
+        <h3>View</h3>
+        <div id="viewInfo">Zoom: 1.00x Rot: 0°</div>
+        <button id="btnReset">Reset</button>
+      </div>
+      <div class="group">
+        <h3>Waypoints (x, y, yaw°)</h3>
+        <div class="wpRow">
+          <input class="x" placeholder="x" />
+          <input class="y" placeholder="y" />
+          <input class="yaw" placeholder="yaw°" />
+          <button class="go">Go</button>
+        </div>
+        <div class="wpRow">
+          <input class="x" placeholder="x" />
+          <input class="y" placeholder="y" />
+          <input class="yaw" placeholder="yaw°" />
+          <button class="go">Go</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
